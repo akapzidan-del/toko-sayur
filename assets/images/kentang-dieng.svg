@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Kentang Dieng Kuning">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="100%" stop-color="#EFEAE0"/>
+    </radialGradient>
+    <radialGradient id="potatoLight" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#F1D59B"/>
+      <stop offset="55%" stop-color="#D9AC63"/>
+      <stop offset="100%" stop-color="#AC7F3B"/>
+    </radialGradient>
+    <radialGradient id="potatoWarm" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#EBC886"/>
+      <stop offset="60%" stop-color="#CE9E53"/>
+      <stop offset="100%" stop-color="#9E712F"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="340" rx="178" ry="30" fill="#C4B9A2" opacity="0.48" filter="url(#softShadow)"/>
+
+  <!-- Back Potato -->
+  <path d="M250 132 C312 115, 385 138, 396 195 C405 242, 362 276, 295 276 C228 276, 186 244, 190 198 C194 158, 212 142, 250 132 Z" fill="url(#potatoWarm)"/>
+  <ellipse cx="268" cy="175" rx="6" ry="3" fill="#8C6226" opacity="0.45"/>
+  <ellipse cx="332" cy="186" rx="5" ry="2.5" fill="#8C6226" opacity="0.4"/>
+
+  <!-- Left Potato -->
+  <path d="M168 192 C215 174, 276 196, 286 244 C295 292, 254 328, 198 326 C144 324, 114 290, 122 246 C128 214, 142 202, 168 192 Z" fill="url(#potatoLight)"/>
+  <ellipse cx="182" cy="238" rx="5" ry="2.5" fill="#8C6226" opacity="0.42"/>
+  <ellipse cx="226" cy="274" rx="6" ry="3" fill="#8C6226" opacity="0.38"/>
+  <ellipse cx="164" cy="224" rx="22" ry="11" fill="#FBE8BD" opacity="0.35" transform="rotate(-20 164 224)"/>
+
+  <!-- Right Potato -->
+  <path d="M342 184 C394 166, 464 192, 474 242 C484 294, 438 328, 378 324 C324 320, 294 286, 304 242 C312 208, 322 192, 342 184 Z" fill="url(#potatoWarm)"/>
+  <ellipse cx="395" cy="232" rx="6" ry="3" fill="#855C21" opacity="0.42"/>
+  <ellipse cx="428" cy="272" rx="5" ry="2.5" fill="#855C21" opacity="0.36"/>
+  <ellipse cx="364" cy="214" rx="26" ry="12" fill="#F9E3B2" opacity="0.3" transform="rotate(-15 364 214)"/>
+
+  <!-- Front Center Potato -->
+  <path d="M266 226 C322 212, 380 236, 386 284 C392 332, 344 360, 284 358 C226 356, 194 326, 202 282 C208 248, 228 235, 266 226 Z" fill="url(#potatoLight)"/>
+  <ellipse cx="252" cy="264" rx="30" ry="14" fill="#FCECC6" opacity="0.38" transform="rotate(-14 252 264)"/>
+  <ellipse cx="318" cy="276" rx="6" ry="3" fill="#8A6023" opacity="0.42"/>
+  <ellipse cx="272" cy="316" rx="5" ry="2.5" fill="#8A6023" opacity="0.38"/>
+  <circle cx="338" cy="312" r="2.2" fill="#8A6023" opacity="0.4"/>
+</svg>

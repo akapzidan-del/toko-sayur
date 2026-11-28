@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Paket Sayur Sop Keluarga">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="100%" stop-color="#EFEAE0"/>
+    </radialGradient>
+    <linearGradient id="kraft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DEC09A"/>
+      <stop offset="100%" stop-color="#BC976B"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="356" rx="190" ry="28" fill="#C4B9A2" opacity="0.48" filter="url(#softShadow)"/>
+
+  <!-- Kraft Tray Base -->
+  <path d="M126 238 L474 238 L442 344 C438 354, 428 360, 416 360 L184 360 C172 360, 162 354, 158 344 Z" fill="url(#kraft)"/>
+  <path d="M126 238 L474 238 L466 254 L134 254 Z" fill="#C9A579"/>
+
+  <!-- Cabbage Wedge -->
+  <g transform="translate(365 208)">
+    <path d="M-45 36 C-52 -15, -8 -58, 48 -46 C78 -10, 68 38, 22 46 Z" fill="#82BC63"/>
+    <path d="M-26 34 C-28 -2, 8 -34, 44 -28 C60 2, 48 32, 16 38 Z" fill="#BFE29E"/>
+    <path d="M-8 34 L34 -16 M8 36 L44 6" stroke="#EFF7DF" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Scallions & Celery -->
+  <g stroke="#2F7A48" stroke-linecap="round" fill="none">
+    <path d="M225 235 C208 165, 198 115, 186 76" stroke-width="10"/>
+    <path d="M244 235 C235 168, 228 118, 222 82" stroke-width="9" stroke="#3D8F57"/>
+    <path d="M262 238 C258 175, 256 128, 255 94" stroke-width="8" stroke="#53A46A"/>
+  </g>
+  <g fill="#45985E">
+    <circle cx="176" cy="96" r="14"/>
+    <circle cx="195" cy="86" r="12"/>
+    <circle cx="212" cy="108" r="13"/>
+  </g>
+
+  <!-- Carrots -->
+  <g transform="rotate(-22 210 218)">
+    <rect x="134" y="190" width="142" height="32" rx="16" fill="#EB641F"/>
+    <path d="M150 202 L248 202" stroke="#FFB578" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <g transform="rotate(-12 232 234)">
+    <rect x="154" y="212" width="136" height="28" rx="14" fill="#F2722A"/>
+  </g>
+
+  <!-- Potatoes -->
+  <ellipse cx="322" cy="236" rx="46" ry="34" fill="#D9AC63"/>
+  <ellipse cx="308" cy="224" rx="18" ry="9" fill="#F8E2B0" opacity="0.4"/>
+  <ellipse cx="388" cy="242" rx="38" ry="28" fill="#CE9E53"/>
+
+  <!-- Green Beans Foreground -->
+  <g stroke="#2B773F" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M170 238 C215 248, 260 250, 304 240"/>
+    <path d="M188 250 C230 258, 272 260, 314 248" stroke="#3A8E4F"/>
+  </g>
+
+  <!-- Front Label Accent on Tray -->
+  <rect x="244" y="286" width="112" height="34" rx="17" fill="#FAF7F2" opacity="0.92"/>
+  <circle cx="268" cy="303" r="6" fill="#1E4D2B"/>
+  <rect x="282" y="299" width="56" height="8" rx="4" fill="#1E4D2B" opacity="0.75"/>
+</svg>

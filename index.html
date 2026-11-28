@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PanenPagi — Toko sayur segar online langsung dari petani lokal Lembang, Dieng, dan Bogor. Dipetik subuh, dikirim di hari yang sama.">
+  <title>PanenPagi — Toko Sayur Segar Online Langsung dari Petani</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231E4D2B'/%3E%3Cpath d='M45 18C30 18 20 27 19 43c8-1 15-4 20-10-4 7-11 11-20 12 1 3 4 4 7 4 14 0 23-11 19-31z' fill='%23FAF7F2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="top-banner" role="region" aria-label="Informasi Promo">
+    <div class="container top-banner-inner">
+      <p>
+        Gratis ongkir untuk belanja minimal <strong>Rp 100.000</strong>
+        <span class="banner-divider" aria-hidden="true">•</span>
+        Gunakan kode promo <button type="button" class="promo-chip" id="copy-promo-btn" title="Salin kode promo SEGAR10">SEGAR10</button> untuk diskon 10%
+      </p>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Beranda PanenPagi">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="10" fill="currentColor"/>
+            <path d="M22.5 9C15 9 10 13.5 9.5 21.5C13.5 21 17 19.5 19.5 16.5C17.5 20 14 22 9.5 22.5C10 24 11.5 24.5 13 24.5C20 24.5 24.5 19 22.5 9Z" fill="#FAF7F2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>PanenPagi</strong>
+          <span>Segar dari Kebun</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <a href="#katalog">Katalog</a>
+        <a href="#paket-masak">Paket Masak</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#cara-pesan">Cara Pesan</a>
+        <a href="#testimoni">Testimoni</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-btn" id="cart-toggle-btn" aria-label="Buka keranjang belanja" aria-controls="cart-drawer" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-btn-label">Keranjang</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Buka menu navigasi" aria-controls="mobile-nav" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#katalog" class="mobile-nav-link">Katalog Sayur</a>
+        <a href="#paket-masak" class="mobile-nav-link">Paket Masak</a>
+        <a href="#keunggulan" class="mobile-nav-link">Keunggulan</a>
+        <a href="#cara-pesan" class="mobile-nav-link">Cara Pesan</a>
+        <a href="#testimoni" class="mobile-nav-link">Testimoni</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Panen Subuh • Lembang, Dieng &amp; Bogor
+          </div>
+          <h1>Sayur Segar Petik Pagi, Siap Masak di Dapur Anda</h1>
+          <p class="hero-lead">
+            Kami bermitra langsung dengan petani lokal untuk menghadirkan sayuran segar berkualitas tinggi. Dipanen subuh, disortir ketat, dan diantar di hari yang sama tanpa layu.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#katalog" class="btn btn-primary">
+              Belanja Sayur Sekarang
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="hero-bundle-btn">
+              Lihat Paket Hemat
+            </button>
+          </div>
+
+          <dl class="hero-stats">
+            <div class="stat-item">
+              <dt>&lt; 12 Jam</dt>
+              <dd>Dari kebun ke dapur</dd>
+            </div>
+            <div class="stat-item">
+              <dt>100% Segar</dt>
+              <dd>Garansi ganti baru</dd>
+            </div>
+            <div class="stat-item">
+              <dt>15+ Kebun</dt>
+              <dd>Mitra petani lokal</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="assets/images/hero-basket.jpg" alt="Keranjang anyaman bambu berisi sayuran segar seperti bayam, pakcoy, wortel, tomat, dan brokoli" width="720" height="580">
+            <div class="hero-floating-card">
+              <span class="floating-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Panen Hari Ini • 05:30 WIB</strong>
+                <span>Siap kirim slot Pagi, Siang &amp; Sore</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Proposition Strip -->
+    <section class="features-section" id="keunggulan">
+      <div class="container">
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c4-4 8-7.5 8-12A8 8 0 0 0 4 10c0 4.5 4 8 8 12z"/>
+                <path d="M12 10v6"/>
+                <path d="M12 13l3-2"/>
+              </svg>
+            </div>
+            <h2>Dipetik Pagi Hari</h2>
+            <p>Sayur dipanen saat embun pagi agar kerenyahan, warna alami, dan gizinya terjaga maksimal.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 11l3 3L22 4"/>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+              </svg>
+            </div>
+            <h2>Sortir Kualitas Ketat</h2>
+            <p>Setiap ikat dan kilogram melewati pemeriksaan kesegaran sebelum dikemas rapi dan higienis.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"/>
+              </svg>
+            </div>
+            <h2>Harga Adil Petani</h2>
+            <p>Memotong rantai tengkulak sehingga petani lebih sejahtera dan harga belanja tetap hemat.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13" rx="2"/>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                <circle cx="5.5" cy="18.5" r="2.5"/>
+                <circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </div>
+            <h2>Kirim Hari yang Sama</h2>
+            <p>Pilih slot pengiriman pagi, siang, atau sore sesuai ritme masak harian keluarga Anda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Product Catalog -->
+    <section class="catalog-section" id="katalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Etalase Segar</span>
+            <h2>Katalog Sayur &amp; Bahan Dapur</h2>
+          </div>
+          <p class="section-subtitle">
+            Pilih sayuran segar harian, bumbu dapur pilihan, hingga paket masak praktis siap olah.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Filter kategori sayuran">
+            <button type="button" class="category-tab is-active" data-category="all" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="category-tab" data-category="daun" role="tab" aria-selected="false">Sayur Daun</button>
+            <button type="button" class="category-tab" data-category="buah" role="tab" aria-selected="false">Sayur Buah</button>
+            <button type="button" class="category-tab" data-category="umbi" role="tab" aria-selected="false">Umbi &amp; Akar</button>
+            <button type="button" class="category-tab" data-category="bumbu" role="tab" aria-selected="false">Bumbu &amp; Rempah</button>
+            <button type="button" class="category-tab" data-category="paket" role="tab" aria-selected="false">Paket Hemat</button>
+          </div>
+
+          <div class="search-sort-group">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input type="search" id="search-input" placeholder="Cari bayam, wortel, atau bumbu..." aria-label="Cari produk sayur">
+              <button type="button" class="clear-search-btn" id="clear-search-btn" aria-label="Hapus pencarian" hidden>&times;</button>
+            </div>
+
+            <div class="sort-box">
+              <label for="sort-select" class="sr-only">Urutkan produk</label>
+              <select id="sort-select" aria-label="Urutkan produk">
+                <option value="popular">Urutkan: Terpopuler</option>
+                <option value="price-asc">Harga: Terendah</option>
+                <option value="price-desc">Harga: Tertinggi</option>
+                <option value="name-asc">Nama: A - Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <p class="catalog-status" id="catalog-status" aria-live="polite">Menampilkan 12 produk segar</p>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Produk dirender oleh app.js -->
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-state-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </div>
+          <h3>Sayur yang dicari belum ditemukan</h3>
+          <p>Coba gunakan kata kunci lain atau lihat kembali seluruh katalog kami.</p>
+          <button type="button" class="btn btn-primary" id="reset-filters-btn">Tampilkan Semua Produk</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlight Bundle Section -->
+    <section class="bundle-section" id="paket-masak">
+      <div class="container">
+        <div class="bundle-banner">
+          <div class="bundle-copy">
+            <span class="section-tag">Praktis &amp; Lebih Hemat</span>
+            <h2>Bingung Masak Apa Hari Ini? Pilih Paket Masak Harian</h2>
+            <p>
+              Tak perlu pusing menimbang satu per satu. Setiap paket sudah diracik pas takarannya untuk masakan rumahan favorit, lengkap dengan bumbu pelengkap dan lebih hemat hingga 17%.
+            </p>
+
+            <div class="bundle-cards-mini">
+              <div class="bundle-mini-item">
+                <div>
+                  <h3>Paket Sayur Sop Keluarga</h3>
+                  <p>Wortel, kentang, kol, buncis, seledri &amp; daun bawang (~800g)</p>
+                  <div class="bundle-mini-price">
+                    <strong>Rp 24.000</strong>
+                    <del>Rp 29.000</del>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm quick-add-bundle" data-product-id="paket-sop">
+                  + Tambah Paket
+                </button>
+              </div>
+
+              <div class="bundle-mini-item">
+                <div>
+                  <h3>Paket Tumis Sehat 3 Hari</h3>
+                  <p>Pakcoy, brokoli, buncis, tomat merah &amp; bawang putih (~1,2 kg)</p>
+                  <div class="bundle-mini-price">
+                    <strong>Rp 38.000</strong>
+                    <del>Rp 45.000</del>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm quick-add-bundle" data-product-id="paket-tumis">
+                  + Tambah Paket
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="bundle-visual">
+            <img src="assets/images/paket-sop.svg" alt="Paket sayur sop lengkap berisi wortel, kentang, kol, buncis, dan seledri" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Order Section -->
+    <section class="steps-section" id="cara-pesan">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <span class="section-tag">Mudah &amp; Cepat</span>
+          <h2>Cara Pesan di PanenPagi</h2>
+          <p class="section-subtitle">Tiga langkah sederhana agar dapur Anda selalu terisi bahan pangan segar.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>Pilih Sayur Segar</h3>
+            <p>Telusuri katalog harian, periksa asal kebun, dan masukkan kebutuhan sayur ke keranjang belanja.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Atur Jadwal Kirim</h3>
+            <p>Isi alamat pengiriman dan pilih slot waktu pengantaran pagi, siang, atau sore sesuai jadwal Anda.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>Terima di Rumah</h3>
+            <p>Kurir kami mengantar langsung ke depan pintu dengan kemasan rapi sehingga sayur tetap renyah.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimoni">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <span class="section-tag">Cerita Pelanggan</span>
+          <h2>Dipercaya Ibu Rumah Tangga &amp; Dapur Sehat</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="Rating 5 dari 5 bintang">★★★★★</div>
+            <blockquote>
+              "Bayam dan kangkungnya datang jam 7 pagi masih renyah banget, nggak ada yang menguning. Anak-anak jadi lahap makan sayur sop di rumah."
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="avatar-initials" aria-hidden="true">RS</span>
+              <div>
+                <strong>Ibu Rina Susanti</strong>
+                <span>Jakarta Selatan • Pelanggan Rutin</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars" aria-label="Rating 5 dari 5 bintang">★★★★★</div>
+            <blockquote>
+              "Paket Tumis Sehat 3 Hari sangat membantu buat yang kerja kantoran. Tinggal cuci dan masak, takarannya pas dan harganya lebih murah dari supermarket."
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="avatar-initials" aria-hidden="true">NP</span>
+              <div>
+                <strong>Nadya Putri</strong>
+                <span>Tangerang Selatan • Pekerja Kantoran</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars" aria-label="Rating 5 dari 5 bintang">★★★★★</div>
+            <blockquote>
+              "Wortel Berastagi dan kentang Dieng-nya berkualitas konsisten buat menu katering sehat kami. Pengemasannya rapi dan ramah lingkungan."
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="avatar-initials" aria-hidden="true">DA</span>
+              <div>
+                <strong>Dimas Anggara</strong>
+                <span>Bandung • Pemilik Katering Sehat</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#" class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="10" fill="currentColor"/>
+              <path d="M22.5 9C15 9 10 13.5 9.5 21.5C13.5 21 17 19.5 19.5 16.5C17.5 20 14 22 9.5 22.5C10 24 11.5 24.5 13 24.5C20 24.5 24.5 19 22.5 9Z" fill="#1E4D2B"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>PanenPagi</strong>
+            <span>Segar dari Kebun</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Menghubungkan hasil panen terbaik petani lokal langsung ke meja makan keluarga Indonesia setiap pagi.
+        </p>
+      </div>
+
+      <div>
+        <h3>Navigasi</h3>
+        <ul class="footer-links">
+          <li><a href="#katalog">Katalog Sayur</a></li>
+          <li><a href="#paket-masak">Paket Masak</a></li>
+          <li><a href="#keunggulan">Keunggulan Kami</a></li>
+          <li><a href="#cara-pesan">Cara Pemesanan</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Layanan Pengiriman</h3>
+        <ul class="footer-info">
+          <li>Area: Jabodetabek &amp; Bandung</li>
+          <li>Slot Pagi: 06.00 – 09.00 WIB</li>
+          <li>Slot Siang: 11.00 – 14.00 WIB</li>
+          <li>Slot Sore: 16.00 – 18.00 WIB</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Hubungi Kami</h3>
+        <ul class="footer-info">
+          <li>WhatsApp: 0812-3456-7890</li>
+          <li>Email: halo@panenpagi.id</li>
+          <li>Jam Layanan: Setiap Hari 05.30 – 20.00 WIB</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 PanenPagi. Semua hak cipta dilindungi.</p>
+      <p>Gunakan kode <strong>SEGAR10</strong> saat checkout untuk diskon 10%.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Over Backdrop & Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" hidden>
+    <div class="cart-header">
+      <div>
+        <h2 id="cart-drawer-title">Keranjang Belanja</h2>
+        <p class="cart-header-sub" id="cart-header-sub">0 item dipilih</p>
+      </div>
+      <button type="button" class="icon-close-btn" id="cart-close-btn" aria-label="Tutup keranjang">
+        &times;
+      </button>
+    </div>
+
+    <!-- Free Shipping Progress -->
+    <div class="shipping-progress-box">
+      <p id="shipping-progress-text">Belanja <strong>Rp 100.000</strong> lagi untuk <strong>Gratis Ongkir</strong></p>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="shipping-progress-fill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="cart-body">
+      <div class="cart-empty" id="cart-empty">
+        <div class="cart-empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+        </div>
+        <h3>Keranjang Anda masih kosong</h3>
+        <p>Yuk pilih sayuran segar yang baru dipanen pagi ini.</p>
+        <button type="button" class="btn btn-secondary" id="cart-browse-btn">Mulai Belanja</button>
+      </div>
+
+      <ul class="cart-items-list" id="cart-items-list">
+        <!-- Item keranjang dirender oleh app.js -->
+      </ul>
+    </div>
+
+    <div class="cart-footer" id="cart-footer" hidden>
+      <form class="promo-form" id="promo-form">
+        <label for="promo-input" class="sr-only">Kode Promo</label>
+        <input type="text" id="promo-input" placeholder="Masukkan kode promo (mis. SEGAR10)" autocomplete="off">
+        <button type="submit" class="btn btn-secondary btn-sm">Terapkan</button>
+      </form>
+      <div class="promo-feedback-row">
+        <p class="promo-feedback" id="promo-feedback" aria-live="polite"></p>
+        <button type="button" class="remove-promo-btn" id="remove-promo-btn" hidden>Hapus promo</button>
+      </div>
+
+      <dl class="cart-summary">
+        <div class="summary-row">
+          <dt>Subtotal</dt>
+          <dd id="summary-subtotal">Rp 0</dd>
+        </div>
+        <div class="summary-row summary-discount" id="summary-discount-row" hidden>
+          <dt>Diskon Promo (<span id="summary-promo-code">SEGAR10</span>)</dt>
+          <dd id="summary-discount">-Rp 0</dd>
+        </div>
+        <div class="summary-row">
+          <dt>Ongkos Kirim</dt>
+          <dd id="summary-shipping">Rp 12.000</dd>
+        </div>
+        <div class="summary-row summary-total">
+          <dt>Total Pembayaran</dt>
+          <dd id="summary-total">Rp 0</dd>
+        </div>
+      </dl>
+
+      <button type="button" class="btn btn-primary btn-full" id="checkout-open-btn">
+        Lanjut ke Pemesanan
+      </button>
+    </div>
+  </aside>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-name" hidden>
+    <div class="modal-dialog product-modal-dialog">
+      <button type="button" class="icon-close-btn modal-close-corner" id="product-modal-close" aria-label="Tutup detail produk">&times;</button>
+      <div class="product-modal-grid">
+        <div class="product-modal-media">
+          <img id="modal-product-img" src="" alt="">
+        </div>
+        <div class="product-modal-info">
+          <div class="modal-badges">
+            <span class="badge-category" id="modal-product-category"></span>
+            <span class="badge-origin" id="modal-product-origin"></span>
+          </div>
+          <h2 id="modal-product-name"></h2>
+          <p class="modal-unit" id="modal-product-unit"></p>
+          <div class="modal-price-row">
+            <strong id="modal-product-price"></strong>
+            <del id="modal-product-old-price" hidden></del>
+          </div>
+          <p class="modal-desc" id="modal-product-desc"></p>
+
+          <div class="modal-meta-box">
+            <div>
+              <strong>Cocok untuk Masakan</strong>
+              <p id="modal-product-recipe"></p>
+            </div>
+            <div>
+              <strong>Tips Penyimpanan</strong>
+              <p id="modal-product-storage"></p>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <div class="qty-stepper modal-qty-stepper">
+              <button type="button" id="modal-qty-minus" aria-label="Kurangi jumlah">&minus;</button>
+              <span id="modal-qty-value">1</span>
+              <button type="button" id="modal-qty-plus" aria-label="Tambah jumlah">+</button>
+            </div>
+            <button type="button" class="btn btn-primary flex-grow" id="modal-add-btn">
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title" hidden>
+    <div class="modal-dialog checkout-modal-dialog">
+      <div class="checkout-modal-header">
+        <h2 id="checkout-modal-title">Konfirmasi Pemesanan</h2>
+        <button type="button" class="icon-close-btn" id="checkout-modal-close" aria-label="Tutup formulir pemesanan">&times;</button>
+      </div>
+
+      <!-- Checkout Form View -->
+      <form id="checkout-form" class="checkout-form" novalidate>
+        <div class="checkout-grid">
+          <div class="checkout-fields">
+            <div class="form-group">
+              <label for="customer-name">Nama Lengkap <span aria-hidden="true">*</span></label>
+              <input type="text" id="customer-name" name="name" placeholder="Contoh: Ibu Siti Rahayu" required>
+              <span class="field-error" id="error-name"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-phone">Nomor WhatsApp <span aria-hidden="true">*</span></label>
+              <input type="tel" id="customer-phone" name="phone" placeholder="Contoh: 081234567890" required>
+              <span class="field-error" id="error-phone"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-address">Alamat Lengkap Pengiriman <span aria-hidden="true">*</span></label>
+              <textarea id="customer-address" name="address" rows="3" placeholder="Nama jalan, nomor rumah, RT/RW, patokan, dan kecamatan" required></textarea>
+              <span class="field-error" id="error-address"></span>
+            </div>
+
+            <div class="form-group">
+              <span class="group-label">Pilih Slot Pengiriman</span>
+              <div class="radio-card-group">
+                <label class="radio-card">
+                  <input type="radio" name="deliverySlot" value="Pagi (06.00 - 09.00 WIB)" checked>
+                  <span>
+                    <strong>Pagi</strong>
+                    <small>06.00 – 09.00</small>
+                  </span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="deliverySlot" value="Siang (11.00 - 14.00 WIB)">
+                  <span>
+                    <strong>Siang</strong>
+                    <small>11.00 – 14.00</small>
+                  </span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="deliverySlot" value="Sore (16.00 - 18.00 WIB)">
+                  <span>
+                    <strong>Sore</strong>
+                    <small>16.00 – 18.00</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="group-label">Metode Pembayaran</span>
+              <div class="radio-card-group radio-card-two">
+                <label class="radio-card">
+                  <input type="radio" name="paymentMethod" value="QRIS / Transfer Bank" checked>
+                  <span>
+                    <strong>QRIS / Transfer</strong>
+                    <small>Konfirmasi otomatis</small>
+                  </span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="paymentMethod" value="Bayar di Tempat (COD)">
+                  <span>
+                    <strong>COD</strong>
+                    <small>Bayar saat sampai</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-notes">Catatan Tambahan (Opsional)</label>
+              <input type="text" id="customer-notes" name="notes" placeholder="Misal: pilih tomat yang agak mengkal, titip satpam">
+            </div>
+          </div>
+
+          <div class="checkout-summary-panel">
+            <h3>Ringkasan Pesanan</h3>
+            <ul class="checkout-items-preview" id="checkout-items-preview"></ul>
+            <dl class="checkout-totals" id="checkout-totals"></dl>
+            <button type="submit" class="btn btn-primary btn-full">
+              Buat Pesanan Sekarang
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <!-- Order Confirmation View -->
+      <div id="order-success-view" class="order-success-view" hidden>
+        <div class="success-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+        </div>
+        <h3>Pesanan Berhasil Dicatat!</h3>
+        <p class="success-subtitle">Terima kasih telah berbelanja sayur segar langsung dari petani PanenPagi.</p>
+
+        <div class="order-receipt-card" id="order-receipt-card">
+          <!-- Diisi oleh app.js -->
+        </div>
+
+        <div class="success-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="whatsapp-order-link">
+            Kirim Detail via WhatsApp
+          </a>
+          <button type="button" class="btn btn-primary" id="order-done-btn">
+            Selesai &amp; Belanja Lagi
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

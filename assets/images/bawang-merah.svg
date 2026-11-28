@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Bawang Merah Brebes">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="100%" stop-color="#EFEAE0"/>
+    </radialGradient>
+    <radialGradient id="shallotSkin" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#D97A90"/>
+      <stop offset="52%" stop-color="#A53A5C"/>
+      <stop offset="100%" stop-color="#6A1E3A"/>
+    </radialGradient>
+    <radialGradient id="shallotDeep" cx="40%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#C86079"/>
+      <stop offset="58%" stop-color="#8C2A4B"/>
+      <stop offset="100%" stop-color="#58142B"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="342" rx="170" ry="26" fill="#C9BFA9" opacity="0.46" filter="url(#softShadow)"/>
+
+  <!-- Back Shallot -->
+  <g>
+    <path d="M294 98 C298 118, 336 142, 342 192 C348 242, 314 272, 278 272 C242 272, 212 242, 218 192 C224 142, 266 118, 272 98 Z" fill="url(#shallotDeep)"/>
+    <path d="M282 114 C272 152, 262 198, 274 268 M290 118 C306 156, 314 202, 294 268" stroke="#531329" stroke-width="1.6" fill="none" opacity="0.35"/>
+  </g>
+
+  <!-- Left Shallot -->
+  <g>
+    <path d="M214 146 C220 168, 260 192, 266 244 C272 296, 236 328, 198 328 C160 328, 128 294, 134 244 C140 192, 184 168, 192 146 Z" fill="url(#shallotSkin)"/>
+    <path d="M202 162 C186 202, 178 250, 192 324 M210 166 C230 206, 236 252, 214 324" stroke="#58162D" stroke-width="1.8" fill="none" opacity="0.32"/>
+    <ellipse cx="180" cy="228" rx="18" ry="30" fill="#F4C5CF" opacity="0.22" transform="rotate(-12 180 228)"/>
+  </g>
+
+  <!-- Right Shallot -->
+  <g>
+    <path d="M392 148 C398 170, 438 194, 444 244 C450 294, 416 326, 378 326 C340 326, 310 294, 316 244 C322 194, 364 170, 370 148 Z" fill="url(#shallotSkin)"/>
+    <path d="M380 164 C364 204, 358 250, 370 322 M388 168 C408 206, 414 252, 392 322" stroke="#58162D" stroke-width="1.8" fill="none" opacity="0.32"/>
+    <ellipse cx="358" cy="228" rx="16" ry="28" fill="#F4C5CF" opacity="0.22" transform="rotate(-10 358 228)"/>
+  </g>
+
+  <!-- Front Halved Shallot -->
+  <g transform="translate(292 295)">
+    <ellipse cx="0" cy="4" rx="56" ry="44" fill="#9A3354"/>
+    <ellipse cx="0" cy="0" rx="53" ry="41" fill="#FBEFF2"/>
+    <ellipse cx="0" cy="0" rx="45" ry="34" fill="none" stroke="#9B3255" stroke-width="4.5"/>
+    <ellipse cx="0" cy="0" rx="34" ry="25" fill="none" stroke="#B65072" stroke-width="3.5"/>
+    <ellipse cx="0" cy="0" rx="22" ry="16" fill="none" stroke="#9B3255" stroke-width="3"/>
+    <ellipse cx="0" cy="0" rx="10" ry="7" fill="#E8C6D0"/>
+  </g>
+</svg>

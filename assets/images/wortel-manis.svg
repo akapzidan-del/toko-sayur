@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Wortel Manis Berastagi">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="100%" stop-color="#EFEAE0"/>
+    </radialGradient>
+    <linearGradient id="carrot1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8A34"/>
+      <stop offset="55%" stop-color="#E85D1A"/>
+      <stop offset="100%" stop-color="#C4450E"/>
+    </linearGradient>
+    <linearGradient id="carrot2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9747"/>
+      <stop offset="60%" stop-color="#EC6420"/>
+      <stop offset="100%" stop-color="#BD420D"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="305" cy="350" rx="165" ry="26" fill="#C9BFA9" opacity="0.45" filter="url(#softShadow)"/>
+
+  <!-- Leafy Green Tops -->
+  <g stroke="#2D6A4F" stroke-linecap="round" fill="none">
+    <path d="M362 152 C388 122, 424 102, 466 95" stroke-width="5"/>
+    <path d="M370 162 C405 142, 444 134, 488 135" stroke-width="4.5"/>
+    <path d="M352 146 C375 110, 405 84, 434 70" stroke-width="4.5"/>
+  </g>
+  <g fill="#3A8357" opacity="0.95">
+    <ellipse cx="422" cy="108" rx="18" ry="8" transform="rotate(-24 422 108)"/>
+    <ellipse cx="448" cy="98" rx="16" ry="7" transform="rotate(-12 448 98)"/>
+    <ellipse cx="468" cy="133" rx="18" ry="7" transform="rotate(6 468 133)"/>
+    <ellipse cx="436" cy="138" rx="15" ry="7" transform="rotate(-8 436 138)"/>
+    <ellipse cx="410" cy="84" rx="15" ry="7" transform="rotate(-38 410 84)"/>
+    <ellipse cx="434" cy="72" rx="14" ry="6" transform="rotate(-28 434 72)"/>
+  </g>
+  <g fill="#529B6B" opacity="0.85">
+    <ellipse cx="395" cy="118" rx="13" ry="6" transform="rotate(-32 395 118)"/>
+    <ellipse cx="456" cy="116" rx="14" ry="6" transform="rotate(-5 456 116)"/>
+  </g>
+
+  <!-- Back Carrot -->
+  <g transform="rotate(-14 290 225)">
+    <path d="M372 156 C382 162, 384 182, 372 194 L165 262 C148 267, 138 258, 146 246 L340 154 C352 149, 364 151, 372 156 Z" fill="url(#carrot2)"/>
+    <path d="M332 167 L324 182 M288 184 L280 202 M242 204 L236 218 M198 225 L193 236" stroke="#B63D0A" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+    <path d="M348 164 L182 238" stroke="#FFB578" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  </g>
+
+  <!-- Middle Carrot -->
+  <g transform="rotate(4 300 245)">
+    <path d="M386 172 C399 181, 400 207, 384 220 L156 290 C136 295, 126 283, 137 269 L352 168 C365 162, 377 165, 386 172 Z" fill="url(#carrot1)"/>
+    <path d="M342 184 L334 203 M295 204 L287 224 M246 226 L239 242 M200 247 L194 260" stroke="#A93708" stroke-width="2.6" stroke-linecap="round" opacity="0.5"/>
+    <path d="M358 179 L174 263" stroke="#FFC18F" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  </g>
+
+  <!-- Front Carrot -->
+  <g transform="rotate(17 315 275)">
+    <path d="M396 205 C408 214, 408 238, 392 250 L185 304 C166 308, 158 297, 169 285 L364 200 C376 195, 388 198, 396 205 Z" fill="url(#carrot2)"/>
+    <path d="M352 216 L345 233 M304 234 L297 251 M256 254 L250 268" stroke="#A93708" stroke-width="2.5" stroke-linecap="round" opacity="0.48"/>
+    <path d="M368 212 L198 282" stroke="#FFC18F" stroke-width="5.5" stroke-linecap="round" opacity="0.42"/>
+  </g>
+</svg>

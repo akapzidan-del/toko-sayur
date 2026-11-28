@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Paket Tumis Sehat 3 Hari">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="100%" stop-color="#EFEAE0"/>
+    </radialGradient>
+    <linearGradient id="mat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E4CCA5"/>
+      <stop offset="100%" stop-color="#C6A777"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="356" rx="195" ry="26" fill="#C4B9A2" opacity="0.48" filter="url(#softShadow)"/>
+
+  <!-- Woven Bamboo Mat -->
+  <rect x="115" y="130" width="370" height="225" rx="22" fill="url(#mat)"/>
+  <g stroke="#B39162" stroke-width="2" opacity="0.4">
+    <line x1="130" y1="168" x2="470" y2="168"/>
+    <line x1="130" y1="208" x2="470" y2="208"/>
+    <line x1="130" y1="248" x2="470" y2="248"/>
+    <line x1="130" y1="288" x2="470" y2="288"/>
+    <line x1="130" y1="324" x2="470" y2="324"/>
+  </g>
+
+  <!-- Pakcoy -->
+  <g transform="rotate(-18 206 235)">
+    <ellipse cx="185" cy="200" rx="34" ry="54" fill="#2A6B3E"/>
+    <ellipse cx="218" cy="204" rx="32" ry="50" fill="#3B844F"/>
+    <path d="M174 226 C174 270, 224 270, 224 226 Z" fill="#D9ECD2"/>
+  </g>
+
+  <!-- Broccoli -->
+  <g transform="translate(330 202)">
+    <rect x="-12" y="24" width="24" height="48" rx="10" fill="#77AD5C"/>
+    <circle cx="-26" cy="4" r="28" fill="#245D36"/>
+    <circle cx="8" cy="-12" r="32" fill="#2D6F41"/>
+    <circle cx="34" cy="10" r="25" fill="#256037"/>
+    <circle cx="-4" cy="16" r="24" fill="#37854E"/>
+  </g>
+
+  <!-- Garlic Bulb -->
+  <g transform="translate(415 278)">
+    <path d="M0 -34 C10 -22, 34 -12, 34 12 C34 28, 18 36, 0 36 C-18 36, -34 28, -34 12 C-34 -12, -10 -22, 0 -34 Z" fill="#F8F3EA" stroke="#DFD5C5" stroke-width="2"/>
+    <path d="M-12 -18 C-16 2, -14 20, -6 34 M12 -18 C16 2, 14 20, 6 34" stroke="#DDD2C0" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Tomatoes -->
+  <g transform="translate(262 292)">
+    <circle cx="0" cy="0" r="30" fill="#D9291E"/>
+    <ellipse cx="-10" cy="-10" rx="8" ry="5" fill="#FF8C82" opacity="0.55" transform="rotate(-30 -10 -10)"/>
+    <path d="M-8 -28 L0 -22 L8 -28 L3 -20 L10 -16 L0 -18 L-9 -16 L-3 -20 Z" fill="#2D6F3E"/>
+  </g>
+  <g transform="translate(324 302)">
+    <circle cx="0" cy="0" r="25" fill="#E4372B"/>
+    <ellipse cx="-8" cy="-8" rx="6" ry="4" fill="#FF8C82" opacity="0.55" transform="rotate(-30 -8 -8)"/>
+    <path d="M-7 -23 L0 -18 L7 -23 L2 -16 L8 -13 L0 -15 L-8 -13 L-2 -16 Z" fill="#2D6F3E"/>
+  </g>
+
+  <!-- Green Beans -->
+  <g stroke="#2B773F" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M168 308 C202 324, 240 330, 276 324"/>
+    <path d="M174 294 C208 310, 246 316, 282 310" stroke="#3D8E52"/>
+  </g>
+</svg>
